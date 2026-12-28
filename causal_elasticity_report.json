@@ -1,0 +1,24 @@
+{
+  "naive_post_diff": 0.1045,
+  "did_att_hat": -0.1355,
+  "did_att_se": 0.0057,
+  "did_95_ci": [
+    -0.1468,
+    -0.1243
+  ],
+  "implied_arc_elasticity_8pct_shock": -1.694,
+  "smd_size_before_psm": 0.5393,
+  "smd_size_after_psm": 0.0152,
+  "placebo_did_att": 0.0028,
+  "placebo_p_value": 0.7343,
+  "matched_did_att": -0.1389,
+  "matched_did_se": 0.0068,
+  "matched_n_merchants": 439,
+  "ipw_did_att": -0.1336,
+  "ipw_did_se": 0.0061,
+  "matched_boot_500_ci": [
+    -0.1526,
+    -0.1252
+  ],
+  "matched_implied_elasticity_8pct": -1.738
+}
